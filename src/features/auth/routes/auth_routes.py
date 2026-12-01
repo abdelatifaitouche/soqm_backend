@@ -26,7 +26,7 @@ from src.features.auth.schemas.user import (
 )
 from src.features.auth.security.dependencies import require_auth, require_permissions
 from src.features.auth.services.auth_service import AuthService
-from src.infra.db.uow import get_db
+from src.api.deps.db_session import get_db
 
 router = APIRouter(prefix="/auth")
 

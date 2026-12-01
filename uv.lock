@@ -195,6 +195,7 @@ dependencies = [
     { name = "python-magic" },
     { name = "python-multipart" },
     { name = "ruff" },
+    { name = "scalar-fastapi" },
     { name = "sqlalchemy" },
     { name = "uvicorn" },
 ]
@@ -220,6 +221,7 @@ requires-dist = [
     { name = "python-magic", specifier = ">=0.4.27" },
     { name = "python-multipart", specifier = ">=0.0.32" },
     { name = "ruff", specifier = ">=0.17.1" },
+    { name = "scalar-fastapi", specifier = ">=1.12.0" },
     { name = "sqlalchemy", specifier = ">=2.0.50" },
     { name = "uvicorn", specifier = ">=0.48.0" },
 ]
@@ -1466,6 +1468,20 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/0a/e8/1e186578076aff7a80735f625005fde678412ab609cd323ed182eb7d6b87/ruff-0.17.1-py3-none-win32.whl", hash = "sha256:1de0030a8aa78c65c5fecb84b2e5c390ac684c0452875a02afc7c083d49a496a", size = 9895093, upload-time = "2026-10-15T15:23:10.582Z" },
     { url = "https://files.pythonhosted.org/packages/6a/2e/da3d9589bae8e8b58f3a48bd5bc0b980232fb14a83bf02c3be7660f87c1b/ruff-0.17.1-py3-none-win_amd64.whl", hash = "sha256:5df76f16580fab58d0f6c98a3ac254a4abceb7b2489b8b678335869cff77b3d7", size = 10097955, upload-time = "2026-10-15T15:23:13.309Z" },
     { url = "https://files.pythonhosted.org/packages/df/c9/0f2a4dea06a5e12c1191ee3d96b1e1233797d0d5e18f97a2b909a95a9836/ruff-0.17.1-py3-none-win_arm64.whl", hash = "sha256:42400b9a6ff8515ff27796f07f92e0195be011c86e81e381606f58ea5502fef4", size = 9853542, upload-time = "2026-10-15T15:23:16.05Z" },
+]
+
+[[package]]
+name = "scalar-fastapi"
+version = "1.12.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "fastapi" },
+    { name = "pydantic" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e3/6c/df0a04b65d47849459a6966fc9a2e7187b02a789719c689bf2eefe962d1b/scalar_fastapi-1.12.0.tar.gz", hash = "sha256:233ff207cd1657be180871684dd4a5fdd16c7751136209d310f3178318bb4344", size = 12163, upload-time = "2026-11-26T17:04:33.609Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/8e/e7/c7f0f286ce317b1d56a7a9708cc81407cb09fc6ded18cebb7847438bc1d6/scalar_fastapi-1.12.0-py3-none-any.whl", hash = "sha256:1eecf6021779907233e45261429ab77bf4ab5a1b33a48fb021aa4706042cbc91", size = 9109, upload-time = "2026-11-26T17:04:32.603Z" },
 ]
 
 [[package]]

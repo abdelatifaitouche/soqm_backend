@@ -12,7 +12,7 @@ from src.features.documents.infrastructure.repositories.document_version_reposit
 from src.features.documents.infrastructure.storage.file_system_storage import (
     FileSystemStorage,
 )
-from src.infra.db.uow import get_db
+from src.api.deps.db_session import get_db
 
 
 def get_service(db: AsyncSession = Depends(get_db)):

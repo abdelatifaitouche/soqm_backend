@@ -1,5 +1,6 @@
 from fastapi import APIRouter, Depends, File, UploadFile
-from fastapi.responses import FileResponse
+from fastapi.exceptions import HTTPException
+from fastapi.responses import FileResponse, JSONResponse
 
 from src.core.pagination import Pagination
 from src.features.documents.api.deps import get_queries, get_service
@@ -20,6 +21,22 @@ from src.features.documents.domain.document import Document
 
 router = APIRouter(prefix="/documents")
 from uuid import UUID
+import httpx
+from src.core.config import settings
+import asyncio
+
+
+async def get_drive_info(token: str):
+    async with httpx.AsyncClient() as client:
+        response = await client.get(
+            f"https://graph.microsoft.com/v1.0/sites/{settings.SOQM_SHAREPOINT_ID}/drive",
+            headers={"Authorization": f"Bearer {token}"},
+        )
+        if response.is_error:
+            print(response.status_code, response.text)
+        response.raise_for_status()
+        payload = response.json()
+        return payload
 
 
 @router.post("/upload/")

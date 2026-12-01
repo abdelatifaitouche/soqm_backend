@@ -19,7 +19,7 @@ class IUnitOfWork(ABC):
                 await self.commit()
         except Exception as e:
             await self.rollback()
-            raise e
+            raise
 
     @abstractmethod
     async def commit(self):

@@ -7,7 +7,7 @@ from src.features.auth.repositories.role_permission_repository import (
     RolePermissionRepository,
 )
 from src.features.auth.security.jwt import decode_access_token
-from src.infra.db.uow import get_db
+from src.api.deps.db_session import get_db
 
 
 class JwtAuth(HTTPBearer):

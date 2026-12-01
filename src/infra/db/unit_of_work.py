@@ -8,7 +8,7 @@ class UnitOfWork(IUnitOfWork):
         self._session = session
 
     async def __aenter__(self):
-        if not self._session.in_transaction:
+        if not self._session.in_transaction():
             await self._session.begin()
         return self
 
